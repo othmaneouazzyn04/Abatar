@@ -1,0 +1,102 @@
+ @import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital@1&display=swap'); 
+
+/* */
+*{ 
+    font-family: 'Ubuntu', sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}  
+
+a{ 
+    color: wheat;
+    text-decoration: none;
+}
+
+body{ 
+    background-image: linear-gradient(to right, #312a2a, #312b7a); 
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 32px 16px;
+}
+
+/* container / hero */
+.container{ 
+    background-image: linear-gradient(to right, #161414c7 30%, #312b7ac7),
+                      url(هك/img0.jpg);  
+    background-position: center;
+    background-size: cover; 
+    background-repeat: no-repeat;
+    width: 100%;
+    max-width: 3300px;
+    height: 650px; 
+} 
+
+.container:hover{ 
+    background-image: linear-gradient(to right, #312a2ac7 ,transparent),
+                      url(هك/img0.jpg); 
+}
+
+/* Header */
+header{ 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+} 
+/* logo */
+.logo{ 
+    font-size: 30px;
+    text-transform: uppercase;
+} 
+
+ul{  
+    width: 60%;
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly; 
+} 
+
+ul a{ 
+    border-bottom: 2px solid transparent ;
+} 
+
+ul a:hover{  
+    border-bottom-color: wheat;
+}
+
+/* Content */
+.content{  
+    color: white;
+    width: 50%; 
+    margin-top: 50px; 
+    padding: 30px;
+} 
+
+.content h2{ 
+    font-size: 100px;
+    text-transform: uppercase;
+} 
+
+.content p{ 
+    letter-spacing: 3px;
+    width: 350px; 
+    padding: 20px 0;
+} 
+/* button */
+.content button{ 
+    font-size: 30px;
+    padding: 6px 10px; 
+    border-radius: 10px;
+    border: 2px solid transparent;
+    cursor: pointer;
+} 
+
+/* hover */
+.content button:hover{ 
+    background-color: transparent;
+    border-color: white;
+    color: white;
+}
